@@ -1,21 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3d59a1&height=190&section=header&text=Nishad%20Aherrao&fontSize=54&fontColor=c0caf5&fontAlignY=38&desc=Security%20Engineer%20%C2%B7%20Applied%20AI&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Nishad Aherrao - Security Engineer, Applied AI"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:3d59a1&height=190&section=header&text=Nishad%20Aherrao&fontSize=54&fontColor=c0caf5&fontAlignY=38&desc=Security%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Nishad Aherrao - Security Engineer"/>
 </div>
 
 ## About Me
 
-Hi, I'm Nishad. I build AI and detection systems that help find and stop abuse at scale. I'm a security engineer at Meta, now in Applied AI, improving Meta's first-party AI models for security and integrity.
+Hi, I'm Nishad. I'm a security engineer at Meta, working in the security and integrity domain.
 
-Over ~6 years at Meta I've:
-
-- 🕸️ Created and led a continuous network-detection engine that investigators use to uncover coordinated adversarial networks
-- 🤖 Led engineering for LLM agents that triage, investigate and resolve integrity cases end to end
-- 🔎 Led a threat-indicator matching platform and rebuilt a graph investigation tool, adding social-network analysis
-
-I work across the stack: Python and Hack backends, batch and streaming pipelines, React/GraphQL front ends, and production LLM agents with evals, cost and latency tuning, and safe rollouts.
-
+- 💻 Full stack at heart: React and GraphQL front ends, Node.js and Python backends
+- 🛠️ I love building things in my own time: full-stack web apps, Discord and Telegram bots, browser extensions and small tools, plus tinkering with my homelab
 - 🎓 B.S. Computer Science, University of Texas at Arlington, with an exchange semester at NTU Singapore
-- 🎮 Outside work: travelling, cooking and video games
+- 🎮 Outside of code: travelling, cooking and video games
 
 <hr>
 
@@ -35,7 +29,6 @@ I work across the stack: Python and Hack backends, batch and streaming pipelines
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![Hack](https://img.shields.io/badge/-Hack-878787?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-black?style=flat-square&logo=php)
