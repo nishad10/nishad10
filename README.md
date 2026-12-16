@@ -4,12 +4,16 @@
 
 ## About Me
 
-Hi, I'm Nishad. I'm a security engineer who builds AI and detection systems that help find and stop abuse at scale. I now work in applied AI, improving AI models for security and integrity.
+Hi, I'm Nishad. I build AI and detection systems that help find and stop abuse at scale. I'm a security engineer at Meta, now in Applied AI, improving Meta's first-party AI models for security and integrity.
 
-- 🕸️ Built and led a continuous network-detection engine that investigators use to uncover coordinated adversarial networks
+Over ~6 years at Meta I've:
+
+- 🕸️ Created and led a continuous network-detection engine that investigators use to uncover coordinated adversarial networks
 - 🤖 Led engineering for LLM agents that triage, investigate and resolve integrity cases end to end
 - 🔎 Led a threat-indicator matching platform and rebuilt a graph investigation tool, adding social-network analysis
-- 🧰 I work across the stack: Python and Hack backends, batch and streaming pipelines, React/GraphQL front ends, and production LLM agents with evals, cost and latency tuning, and safe rollouts
+
+I work across the stack: Python and Hack backends, batch and streaming pipelines, React/GraphQL front ends, and production LLM agents with evals, cost and latency tuning, and safe rollouts.
+
 - 🎓 B.S. Computer Science, University of Texas at Arlington, with an exchange semester at NTU Singapore
 - 🎮 Outside work: travelling, cooking and video games
 
