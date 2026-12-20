@@ -19,12 +19,13 @@ Hi, I'm Nishad. I'm a security engineer at Meta, working in the security and int
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [utacsec](https://github.com/nishad10/utacsec) | Full-stack website for the UTA Cybersecurity Club, where admins manage events from a dashboard | React, Node.js, Express, MongoDB |
-| [csecDiscordBot](https://github.com/nishad10/csecDiscordBot) | Discord bot for the club's server: moderation and event RSVPs straight from chat | JavaScript |
 | [discordBot](https://github.com/nishad10/discordBot) and [telegramBot](https://github.com/nishad10/telegramBot) | Moderation and price/news bots for the Radium Core community | JavaScript |
-| [superchat](https://github.com/nishad10/superchat) | Desktop chat app with chatrooms, user privileges, file transfer and spell check | C++ |
 | [closestAirport](https://github.com/nishad10/closestAirport) | Finds the closest airport using great-circle distance, with a focus on performance | C++ |
 | [searchEngine](https://github.com/nishad10/searchEngine) | A small search engine that returns the closest matching document for a query | Python |
 | [faceRecognitionSecurity](https://github.com/nishad10/faceRecognitionSecurity) | Spots strangers on a camera feed using pre-built face recognition models | Python |
+| [File2PNGWeb](https://github.com/nishad10/File2PNGWeb) | Turns any file into a PNG image you can share; live at file2pngweb.vercel.app | JavaScript, Next.js, React |
+| [wholesome-reddit-chrome-extension](https://github.com/nishad10/wholesome-reddit-chrome-extension) | Chrome extension that replaces the new tab page with a wholesome picture from Reddit | JavaScript |
+| [prologParentAI](https://github.com/nishad10/prologParentAI) | A chatbot that talks like a parent asking about your school day, with the logic in Prolog and a Python front end | Prolog, Python |
 | [CollectiveVR](https://blog.uta.edu/cseseniordesign/2020/12/04/collectivevr/) | Senior design project: a VR hospice-care experience for UTA's College of Nursing | VR |
 
 ### Programming Languages
